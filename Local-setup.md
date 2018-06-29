@@ -13,3 +13,5 @@ Follow these steps to run the website on your local machine:
 4. Once there, type: python -m http.server
 
 5. Browse to : http://localhost:8000
+
+6. To stop the server press 'ctrl'+'c' in the command window. (It may take a minute or two to stop).
