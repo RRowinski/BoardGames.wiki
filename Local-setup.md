@@ -4,15 +4,15 @@ Follow these steps to run the website on your local machine:
     * [https://www.python.org/downloads/](https://www.python.org/downloads/)
     * Be sure to select the option to add Python to your environment variables (path)
 
-2. [Clone](https://desktop.github.com/) (or download) a copy of the ['gh-pages' branch](https://github.com/RRowinski/BoardGames/tree/gh-pages) to your local machine
+2. [Clone](https://desktop.github.com/) (or download) a copy of the ['gh-pages' branch](https://github.com/RRowinski/BoardGames/tree/gh-pages) to your local machine.
     * When working on new changes, clone the branch you want to work on instead.
 
 3. Open up a command window in the folder where index.html is located
     * 'Windows key - cmd - enter'
-    *  Browse to file e.g. Type in: cd .\*User*\Documents\GitHub\BoardGames\
+    *  Browse to the file e.g. Type in: cd .\*User*\Documents\GitHub\BoardGames\
 
-4. Once there, type: python -m http.server
+4. Once there, type: 'python -m http.server' (without quotes) then press enter.
 
-5. Browse to : http://localhost:8000
+5. In any browser browse to : http://localhost:8000 (this should load up the dashboard)
 
 6. To stop the server press 'ctrl'+'c' in the command window. (It may take a minute or two to stop).
